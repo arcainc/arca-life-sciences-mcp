@@ -1,5 +1,7 @@
 # Arca Life Sciences MCP server
 
+[![Arca Life Sciences MCP connector](https://glama.ai/mcp/connectors/inc.arca.app/arca-life-sciences/badges/score.svg)](https://glama.ai/mcp/connectors/inc.arca.app/arca-life-sciences)
+
 Free, no-key search of PubMed, FDA drug and device records and ClinicalTrials.gov, with citations.
 
 Arca Life Sciences is a free remote MCP server for biomedical, clinical and regulatory research, run by [Arca](https://www.arca.inc). One endpoint, no API key, no sign-up.
