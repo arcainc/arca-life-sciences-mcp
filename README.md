@@ -10,7 +10,7 @@ Arca Life Sciences is a free remote MCP server for biomedical, clinical and regu
 - **Docs:** https://www.arca.inc/mcp
 - **Official MCP Registry:** `inc.arca/life-sciences`
 
-This repository holds documentation and client configuration only. The server itself is hosted by Arca and is not open source; there is nothing to install or run locally.
+Arca hosts the MCP server. This repository provides client configuration, documentation, and optional agent skills.
 
 ## Tools
 
@@ -59,6 +59,22 @@ npx -y mcp-remote https://app.arca.inc/api/public/mcp
 Microsoft 365 Copilot:
 
 Build and sideload the [Arca Research app package](copilot/README.md). It connects to the same free public endpoint. Custom app upload and Copilot access depend on your Microsoft 365 license and organization policy. No Arca sign-in is needed.
+
+## Agent skills
+
+Run the command for the skill you want, then select your agent in the installer.
+
+**Arca Research** helps your agent find and cite public clinical and regulatory evidence with the Arca Research connector.
+
+```bash
+npx skills add arcainc/arca-life-sciences-mcp --skill arca-research
+```
+
+**Arca Bio** explains a recorded result for the published ubiquitin reference structure. It uses the report included with the skill.
+
+```bash
+npx skills add arcainc/arca-life-sciences-mcp --skill arca-bio
+```
 
 ## Example prompts
 
