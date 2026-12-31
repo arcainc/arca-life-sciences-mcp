@@ -3,7 +3,7 @@
   "schema_version": "v2.4",
   "name_for_human": "Arca Research",
   "namespace": "arcaResearch",
-  "description_for_human": "Search scientific literature, FDA records and clinical trials with Arca.",
+  "description_for_human": "List datasets and read public records. Searches require Arca sign-in.",
   "description_for_model": "Use Arca to search public life sciences evidence and read source records. Includes scientific literature, FDA drug and device records, clinical trials and other public datasets. Use for all scientific and regulatory research requests.",
   "contact_email": "contact@arca.inc",
   "legal_info_url": "https://arca.inc/legal/terms-of-service",

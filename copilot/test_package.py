@@ -1,4 +1,4 @@
-"""Guard the free research connection and its continuation link."""
+"""Guard the public research connection and its continuation link."""
 
 import json
 from pathlib import Path
@@ -21,7 +21,7 @@ class PackageTests(unittest.TestCase):
         self.assertLessEqual(len(short), 80)
         self.assertIn("Microsoft 365 Copilot", short)
         self.assertIn("agents for Microsoft Copilot", full)
-        for required in ["https://www.arca.inc/mcp", "https://www.arca.inc/support", "English", "no Arca account", "public records only", "outside Teams"]:
+        for required in ["https://www.arca.inc/mcp", "https://www.arca.inc/support", "English", "authenticated connection", "$5 once", "$12 per 1,000 searches", "public records only", "outside Teams"]:
             self.assertIn(required, full)
 
     def test_function_descriptions_are_complete_sentences(self):
