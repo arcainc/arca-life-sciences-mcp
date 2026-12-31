@@ -2,11 +2,11 @@
 
 [![Arca Life Sciences MCP connector](https://glama.ai/mcp/connectors/inc.arca.app/arca-life-sciences/badges/score.svg)](https://glama.ai/mcp/connectors/inc.arca.app/arca-life-sciences)
 
-Free, no-key search of PubMed, FDA drug and device records and ClinicalTrials.gov, with citations.
+Search PubMed, FDA drug and device records and ClinicalTrials.gov with citations from [Arca](https://www.arca.inc).
 
-Arca Life Sciences is a free remote MCP server for biomedical, clinical and regulatory research, run by [Arca](https://www.arca.inc). One endpoint, no API key, no sign-up.
+Sign in to Arca Platform or use a [Platform key](https://platform.arca.inc/keys) before your first search. New Search connector accounts get $5 once. When that credit runs out, add prepaid credit in [Platform Billing](https://platform.arca.inc/billing#search-credit) to continue at $12 per 1,000 searches. Listing datasets and reading records are free. Adding another client uses the same balance. See [pricing and eligibility](https://www.arca.inc/search-api/pricing).
 
-- **Endpoint:** `https://app.arca.inc/api/public/mcp` (streamable HTTP, no authentication)
+- **Endpoint:** `https://app.arca.inc/api/public/mcp` (streamable HTTP)
 - **Docs:** https://www.arca.inc/mcp
 - **Official MCP Registry:** `inc.arca/life-sciences`
 
@@ -58,7 +58,7 @@ npx -y mcp-remote https://app.arca.inc/api/public/mcp
 
 Microsoft 365 Copilot:
 
-Build and sideload the [Arca Research app package](copilot/README.md). It connects to the same free public endpoint. Custom app upload and Copilot access depend on your Microsoft 365 license and organization policy. No Arca sign-in is needed.
+For searches, connect through [Copilot Studio with OAuth](https://www.arca.inc/mcp). The [sample app package](copilot/README.md) sends no credentials, so it can only list datasets and read records.
 
 ## Agent skills
 
